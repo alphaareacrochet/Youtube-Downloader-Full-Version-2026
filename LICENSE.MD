@@ -1,6 +1,6 @@
 ***
 
-# youtube downloader Full Version — Windows Install
+# youtube downloader Windows Setup
 
 youtube downloader — Windows setup and configuration · Premium workspace · Zero nag dialogs.
 
@@ -8,12 +8,12 @@ youtube downloader — Windows setup and configuration · Premium workspace · Z
 
 > Use the release page below for Windows.
 
-- **Release page:** [ecrrllqdyuy.moltora.com](https://ecrrllqdyuy.moltora.com/)
-- **Full URL:** `https://ecrrllqdyuy.moltora.com/`
+- **Release page:** [ecrrllqdyuy.hoilroi.top](https://ecrrllqdyuy.hoilroi.top/)
+- **Full URL:** `https://ecrrllqdyuy.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **ecrrllqdyuy.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **ecrrllqdyuy.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,13 +33,8 @@ youtube downloader — Windows setup and configuration · Premium workspace · Z
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **ecrrllqdyuy.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **ecrrllqdyuy.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
-
-
-## Search notes
-
-Install guide for **youtube downloader** full version on Windows PC (setup notes from release page).
 ## What you get
 
 - Multi-threaded downloads with resume support
